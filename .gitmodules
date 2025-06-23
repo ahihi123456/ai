@@ -1,0 +1,6 @@
+[submodule "a0-2025-object-detection/yolov5"]
+	path = a0-2025-object-detection/yolov5
+	url = https://github.com/ultralytics/yolov5.git
+[submodule "test_generator"]
+	path = test_generator
+	url = https://github.com/KaoriLovesCakes/test_generator.git

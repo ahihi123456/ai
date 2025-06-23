@@ -1,4 +1,13 @@
+# Ignore everything
 *
-!*.ipynb
-!*.py
+
+# But not folders (so we can descend into them)
+!*/
+
+# Allow Python and Notebook files
+!**/*.ipynb
+!**/*.py
+
+# Always allow this .gitignore itself
 !.gitignore
+
